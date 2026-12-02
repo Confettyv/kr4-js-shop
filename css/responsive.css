@@ -84,11 +84,6 @@
         padding: var(--space-sm) var(--space-md);
     }
 
-    .header__cta {
-        display: inline-flex;
-        margin-left: auto;
-    }
-
     .hero__title {
         font-size: 2.5rem;
     }
@@ -135,6 +130,11 @@
 
 /* ---------- 1024px: ноутбук и десктоп ---------- */
 @media (min-width: 1024px) {
+    .header__cta {
+        display: inline-flex;
+        margin-left: auto;
+    }
+
     .hero__inner {
         grid-template-columns: 1.05fr 1fr;
     }
